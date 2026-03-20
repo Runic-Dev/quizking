@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "correct": "Paris",
+    "wrong": ["London", "Berlin", "Madrid"]
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "correct": "Mars",
+    "wrong": ["Venus", "Jupiter", "Saturn"]
+  },
+  {
+    "question": "What is the largest mammal on Earth?",
+    "correct": "Blue Whale",
+    "wrong": ["African Elephant", "Giraffe", "Hippopotamus"]
+  },
+  {
+    "question": "In what year did World War II end?",
+    "correct": "1945",
+    "wrong": ["1944", "1946", "1943"]
+  },
+  {
+    "question": "What is the chemical symbol for gold?",
+    "correct": "Au",
+    "wrong": ["Ag", "Fe", "Cu"]
+  },
+  {
+    "question": "Which programming language was created by Brendan Eich?",
+    "correct": "JavaScript",
+    "wrong": ["Python", "Java", "C++"]
+  },
+  {
+    "question": "What is the smallest prime number?",
+    "correct": "2",
+    "wrong": ["1", "3", "0"]
+  },
+  {
+    "question": "Which element has the atomic number 1?",
+    "correct": "Hydrogen",
+    "wrong": ["Helium", "Oxygen", "Carbon"]
+  },
+  {
+    "question": "True or False: The Great Wall of China is visible from space with the naked eye.",
+    "correct": "False",
+    "wrong": ["True"]
+  },
+  {
+    "question": "What is the speed of light in a vacuum (approximately)?",
+    "correct": "300,000 km/s",
+    "wrong": ["150,000 km/s", "500,000 km/s", "1,000,000 km/s"]
+  }
+]
